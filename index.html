@@ -49,14 +49,20 @@ section{padding:64px 0}
 .qualifications p:last-child{margin-bottom:0}
 .experience{margin-top:46px;padding-top:36px;border-top:1px solid var(--line)}
 .experience .lead{margin-bottom:0;font-size:16px}
-.experience-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:28px;background:white;border:1px solid var(--line);border-radius:4px;overflow:hidden}
+.experience-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:28px;background:white;border:1px solid var(--line);border-radius:4px;overflow:hidden}
 .experience-item{padding:26px 20px;text-align:center}
-.experience-item+.experience-item{border-left:1px solid var(--line)}
+.experience-item:nth-child(even){border-left:1px solid var(--line)}
+.experience-item:nth-child(n+3){border-top:1px solid var(--line)}
 .experience-item h3{font-size:36px;letter-spacing:1px;margin-bottom:12px}
 .experience-item .organization{font-size:15px;font-weight:bold;line-height:1.45;margin-bottom:10px}
 .experience-item .specialty{font-size:14px;line-height:1.55;color:#565c55;margin:0}
 .experience-disclaimer{max-width:800px;margin:18px auto 0;text-align:center;font-size:12px;line-height:1.6;color:#555d55}
-@media(max-width:600px){.experience{margin-top:32px;padding-top:28px}.experience-grid{grid-template-columns:1fr}.experience-item+.experience-item{border-left:0;border-top:1px solid var(--line)}.experience-item{padding:21px 16px}.experience-item h3{font-size:30px}}
+@media(max-width:600px){.experience{margin-top:32px;padding-top:28px}.experience-grid{grid-template-columns:1fr}.experience-item:nth-child(even){border-left:0}.experience-item+.experience-item{border-top:1px solid var(--line)}.experience-item{padding:21px 16px}.experience-item h3{font-size:30px}}
+.expertise{margin-top:40px;padding-top:30px;border-top:1px solid var(--line)}
+.expertise-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:24px}
+.expertise-item{display:flex;align-items:center;gap:12px;background:white;border:1px solid var(--line);border-radius:4px;padding:14px 18px;font-size:15px;font-weight:bold;color:var(--green)}
+.expertise-item .symbol{flex:0 0 25px;width:25px;height:25px;margin:0}
+@media(max-width:600px){.expertise-grid{grid-template-columns:1fr}.expertise{margin-top:30px}}
 .note{font-size:13px;color:#555d55;margin-top:22px}
 .contact{background:var(--red);color:white;text-align:center}
 .contact .kicker,.contact a{color:white}
@@ -127,20 +133,33 @@ a:focus-visible{outline:2px solid currentColor;outline-offset:4px}
 <section id="about" class="cream"><div class="wrap"><div class="about-grid">
 <div><p class="kicker">About the Company</p><h2>Independent. Qualified. Accountable.</h2>
 <p>Barnaby Redapple Environmental Services LLC is an independently owned environmental services company based in Cincinnati, Ohio, established to provide facility owners with a practical alternative to in-house staffing and larger service providers.</p>
-<p>Our founder is a state-certified wastewater operator whose professional background includes municipal wastewater treatment, industrial stormwater treatment, biological process control, solids handling, dewatering, equipment monitoring and regulatory compliance. Barnaby Redapple brings this experience to smaller facilities through independent, practical and cost-conscious operational support.</p>
+<p>Our founder is a state-certified wastewater treatment professional with hands-on experience in municipal wastewater, drinking water and stormwater treatment. This broad operational background informs our approach to helping facility owners maintain reliable treatment systems, meet regulatory requirements and manage operating costs.</p>
 <p>Every facility is different. Service agreements can be structured around routine operational oversight, scheduled site visits, individual projects or short-term technical assistance.</p>
 </div>
 <aside class="qualifications"><h3>Professional Qualifications</h3><p><strong>Ohio Class III</strong><br>Wastewater Operator Certification</p><p><strong>Indiana Class II</strong><br>Wastewater Operator Certification</p><h3>Service Area</h3><p>Based in Cincinnati, Ohio. Inquiries welcome from facilities in Ohio and Indiana.</p><p class="note">Service availability is subject to applicable state requirements, travel distance and scheduling.</p></aside>
 </div>
 <div class="experience" aria-labelledby="experience-heading">
-<div class="center"><p class="kicker">Founder’s Background</p><h2 id="experience-heading">Professional Experience</h2><p class="lead">Our founder brings hands-on operational experience from major wastewater and stormwater treatment facilities throughout the Greater Cincinnati region.</p></div>
+<div class="center"><p class="kicker">Founder’s Background</p><h2 id="experience-heading">Professional Experience</h2><p class="lead">Our founder brings hands-on operational experience from municipal wastewater, drinking water and airport stormwater treatment facilities throughout the Greater Cincinnati region.</p></div>
 <div class="experience-grid">
 <article class="experience-item"><h3>MSD</h3><p class="organization">Metropolitan Sewer District of Greater Cincinnati</p><p class="specialty">Municipal Wastewater Treatment</p></article>
 <article class="experience-item"><h3>SD1</h3><p class="organization">Sanitation District No. 1 of Northern Kentucky</p><p class="specialty">Municipal Wastewater Treatment</p></article>
 <article class="experience-item"><h3>CVG</h3><p class="organization">Cincinnati/Northern Kentucky International Airport</p><p class="specialty">Airport Stormwater Treatment</p></article>
+<article class="experience-item"><h3>GCWW</h3><p class="organization">Greater Cincinnati Water Works</p><p class="specialty">Drinking Water Treatment</p></article>
 </div>
 <p class="experience-disclaimer">Organizations listed represent the founder’s prior professional experience, not clients or affiliates of Barnaby Redapple Environmental Services LLC. No endorsement is implied.</p>
 </div>
+<div class="expertise" aria-labelledby="expertise-heading">
+<div class="center"><p class="kicker">Operational Background</p><h2 id="expertise-heading">Technical Expertise</h2></div>
+<div class="expertise-grid">
+<div class="expertise-item"><svg class="symbol" aria-hidden="true"><use href="#gear"/></svg>Treatment Plant Operations</div>
+<div class="expertise-item"><svg class="symbol" aria-hidden="true"><use href="#flask"/></svg>Laboratory Analysis</div>
+<div class="expertise-item"><svg class="symbol" aria-hidden="true"><use href="#drop"/></svg>Sampling &amp; Testing</div>
+<div class="expertise-item"><svg class="symbol" aria-hidden="true"><use href="#check"/></svg>Regulatory Compliance</div>
+<div class="expertise-item"><svg class="symbol" aria-hidden="true"><use href="#chart"/></svg>Process Monitoring &amp; Optimization</div>
+<div class="expertise-item"><svg class="symbol" aria-hidden="true"><use href="#gear"/></svg>Equipment Operation</div>
+<div class="expertise-item"><svg class="symbol" aria-hidden="true"><use href="#building"/></svg>Solids Management</div>
+<div class="expertise-item"><svg class="symbol" aria-hidden="true"><use href="#search"/></svg>Operational Troubleshooting</div>
+</div></div>
 </div></section>
 <section id="contact" class="contact"><div class="wrap">
 <p class="kicker">Get in Touch</p><h2>Let's Discuss Your Facility.</h2>
