@@ -1,147 +1,134 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Barnaby Redapple Environmental Services LLC</title>
-
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Barnaby Redapple Environmental Services LLC. Independent wastewater operations, compliance assistance and technical support in Ohio and Indiana.">
+<title>Barnaby Redapple | Environmental Services</title>
 <style>
-    * {
-        box-sizing: border-box;
-    }
-
-    body {
-        margin: 0;
-        font-family: Georgia, serif;
-        background: #ffffff;
-        color: #292929;
-        text-align: center;
-    }
-
-    header {
-        padding: 40px 20px 15px;
-    }
-
-    .logo {
-        width: 650px;
-        max-width: 95%;
-        height: auto;
-    }
-
-    main {
-        max-width: 800px;
-        margin: auto;
-        padding: 20px 25px 50px;
-    }
-
-    h1 {
-        font-size: 28px;
-        font-weight: normal;
-        color: #333333;
-    }
-
-    h2 {
-        font-size: 23px;
-        color: #8b2020;
-        margin-top: 35px;
-    }
-
-    p {
-        font-size: 18px;
-        line-height: 1.7;
-    }
-
-    hr {
-        border: none;
-        height: 1px;
-        background: #cccccc;
-        margin: 35px 0;
-    }
-
-    a {
-        color: #8b2020;
-        text-decoration: none;
-    }
-
-    a:hover {
-        text-decoration: underline;
-    }
-
-    footer {
-        background: #292929;
-        color: #eeeeee;
-        padding: 25px 15px;
-        font-size: 13px;
-    }
+:root{--red:#a32925;--green:#244b37;--cream:#f6f3eb;--ink:#252925;--line:#dddcd4}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:white;color:var(--ink);font:16px/1.7 Arial,Helvetica,sans-serif}
+h1,h2,h3{font-family:Georgia,'Times New Roman',serif;line-height:1.2;margin:0 0 15px}
+h1{font-size:clamp(32px,5vw,54px);font-weight:normal;letter-spacing:-1px}
+h2{font-size:clamp(29px,4vw,40px);font-weight:normal}
+h3{font-size:23px;color:var(--green)}
+p{margin:0 0 16px}
+a{color:var(--red)}
+.wrap{width:min(1100px,100%);margin:auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:10;background:white;border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:center;gap:clamp(17px,5vw,50px);align-items:center;min-height:62px}
+nav a{font-size:12px;font-weight:bold;letter-spacing:1.4px;text-transform:uppercase;text-decoration:none;color:var(--green);padding:15px 0}
+nav a:hover,nav a:focus-visible{color:var(--red);text-decoration:underline}
+section{padding:64px 0}
+.hero{text-align:center;padding:24px 0 55px}
+.logo{display:block;width:min(100%,490px);aspect-ratio:1.6;object-fit:cover;object-position:center;margin:0 auto 24px}
+.hero h1{max-width:800px;margin:0 auto 16px}
+.lead{max-width:740px;margin:0 auto 24px;color:#565c55;font-size:18px}
+.button{display:inline-block;padding:13px 24px;border-radius:3px;background:var(--red);color:white;text-decoration:none;font-weight:bold;font-size:15px}
+.button:hover{background:#85221f}
+.credentials{background:var(--green);color:white;padding:24px 0}
+.credential-grid{display:grid;grid-template-columns:1fr 1fr;text-align:center}
+.credential-grid div+div{border-left:1px solid #ffffff55}
+.credential-grid strong{display:block;font:normal clamp(19px,3vw,27px) Georgia,serif}
+.credential-grid span{font-size:13px;color:#e2e9df}
+.cream{background:var(--cream)}
+.center{text-align:center}
+.kicker{font-size:12px;text-transform:uppercase;letter-spacing:2px;font-weight:bold;color:var(--red);margin-bottom:10px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:30px}
+.service{padding:24px;background:white;border:1px solid var(--line);border-top:3px solid var(--green);border-radius:4px}
+.service p{font-size:15px;margin:0;color:#4e554e}
+.symbol{width:31px;height:31px;color:var(--green);fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;margin-bottom:13px}
+.sectors{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:28px 0 0}
+.sector{text-align:center;border:1px solid var(--line);padding:19px 10px;border-radius:4px;font-weight:bold;font-size:15px;color:var(--green)}
+.sector .symbol{display:block;margin:0 auto 9px}
+.about-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:45px;align-items:start}
+.qualifications{background:white;border-left:4px solid var(--red);padding:24px}
+.qualifications h3{margin-bottom:12px}
+.qualifications p:last-child{margin-bottom:0}
+.note{font-size:13px;color:#555d55;margin-top:22px}
+.contact{background:var(--red);color:white;text-align:center}
+.contact .kicker,.contact a{color:white}
+.contact p{max-width:700px;margin:0 auto 15px}
+.contact-links{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:25px}
+.contact-links a{display:inline-block;padding:12px 18px;border:1px solid #ffffffb3;border-radius:3px;text-decoration:none;overflow-wrap:anywhere;max-width:100%}
+.contact-links a:first-child{background:white;color:var(--red);font-weight:bold}
+footer{background:#222a24;color:#e4e7e2;padding:25px 18px;text-align:center;font-size:13px}
+a:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+@media(max-width:760px){section{padding:45px 0}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.about-grid{grid-template-columns:1fr;gap:20px}.hero{padding-top:12px}.logo{margin-bottom:15px}.service{padding:18px}.service h3{font-size:20px}}
+@media(max-width:440px){.grid{grid-template-columns:1fr}.sectors{grid-template-columns:repeat(2,minmax(0,1fr))}.credential-grid div{padding:0 8px}.wrap{padding:0 16px}.lead{font-size:16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
-
 <body>
-
-<header>
-    <img src="logo2.png"
-         class="logo"
-         alt="Barnaby Redapple Environmental Services">
-</header>
-
+<!-- Reusable line icons; no external libraries needed. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="2"/><path d="M12 2v5m0 10v5M2 12h5m10 0h5M5 5l3.5 3.5m7 7L19 19M5 19l3.5-3.5m7-7L19 5"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="18" rx="2"/><path d="M9 4V2h6v2M8 13l3 3 5-6"/></symbol>
+<symbol id="chart" viewBox="0 0 24 24"><path d="M3 3v18h18M6 15l5-5 4 3 6-8"/></symbol>
+<symbol id="flask" viewBox="0 0 24 24"><path d="M9 3h6m-5 0v7L4 19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2l-6-9V3M7 15h10"/></symbol>
+<symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v6l4 2"/></symbol>
+<symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></symbol>
+<symbol id="building" viewBox="0 0 24 24"><path d="m3 8 9-5 9 5H3Zm2 12h14M3 22h18M7 10v8m5-8v8m5-8v8"/></symbol>
+<symbol id="factory" viewBox="0 0 24 24"><path d="M3 21V9l7 4V8l7 4V3h3l1 18H3ZM7 17h1m4 0h1m4 0h1"/></symbol>
+<symbol id="house" viewBox="0 0 24 24"><path d="m2 11 10-8 10 8M5 9v12h14V9M10 21v-7h4v7"/></symbol>
+<symbol id="school" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5-10-5Zm4 2v7c3 3 9 3 12 0v-7m4-2v8"/></symbol>
+<symbol id="tent" viewBox="0 0 24 24"><path d="M2 21 12 3l10 18H2Zm6 0 4-9 4 9"/></symbol>
+<symbol id="drop" viewBox="0 0 24 24"><path d="M12 2C9 7 5 11 5 15a7 7 0 0 0 14 0c0-4-4-8-7-13Z"/></symbol>
+</svg>
+<nav aria-label="Main navigation"><div class="wrap">
+<a href="#home">Home</a><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a>
+</div></nav>
 <main>
-
-    <h1>Independent Wastewater &amp; Environmental Services</h1>
-
-    <p>
-        Barnaby Redapple Environmental Services LLC
-        is an independent environmental services company
-        based in Cincinnati, Ohio, specializing in
-        wastewater treatment operations, regulatory
-        compliance, and facility performance.
-    </p>
-
-    <hr>
-
-    <h2>Our Services</h2>
-
-    <p>
-        Contract Wastewater Operations<br>
-        Operator of Record Services<br>
-        Regulatory Compliance Assistance<br>
-        Process Monitoring and Optimization<br>
-        Operational Assessments<br>
-        Environmental Consulting
-    </p>
-
-    <h2>Professional Certifications</h2>
-
-    <p>
-        Ohio Class III Wastewater Operator<br>
-        Indiana Class II Wastewater Operator
-    </p>
-
-    <hr>
-
-    <h2>Contact Us</h2>
-
-    <p>
-        Cincinnati, Ohio<br><br>
-
-        <a href="tel:5133946562">
-            (513) 394-6562
-        </a>
-
-        <br>
-
-        <a href="mailto:barnabyredapple@gmail.com">
-            barnabyredapple@gmail.com
-        </a>
-    </p>
-
+<section id="home" class="hero"><div class="wrap">
+<img class="logo" src="logo2.png" alt="Barnaby Redapple Environmental Services">
+<p class="kicker">Independent Wastewater Services</p>
+<h1>Practical Solutions for Wastewater Treatment.</h1>
+<p class="lead">Contract operations, regulatory compliance assistance and technical support for wastewater treatment facilities. Independent expertise, practical solutions and professional accountability.</p>
+<a class="button" href="#contact">Request a Consultation</a>
+</div></section>
+<div class="credentials"><div class="wrap credential-grid">
+<div><strong>Ohio Class III</strong><span>Wastewater Operator Certification</span></div>
+<div><strong>Indiana Class II</strong><span>Wastewater Operator Certification</span></div>
+</div></div>
+<section id="services" class="cream"><div class="wrap">
+<div class="center"><p class="kicker">What We Do</p><h2>Our Services</h2><p class="lead">Flexible operational and technical support tailored to the needs of your facility.</p></div>
+<div class="grid">
+<article class="service"><svg class="symbol" aria-hidden="true"><use href="#gear"/></svg><h3>Contract Operations</h3><p>Routine site visits, process monitoring, equipment inspections, operational adjustments and operator-of-record services where authorized.</p></article>
+<article class="service"><svg class="symbol" aria-hidden="true"><use href="#check"/></svg><h3>Regulatory Compliance</h3><p>Permit review, discharge monitoring reports, operational documentation, sampling schedules and inspection preparation.</p></article>
+<article class="service"><svg class="symbol" aria-hidden="true"><use href="#chart"/></svg><h3>Process Optimization</h3><p>Troubleshooting biological treatment, aeration, settling, solids management and industrial pretreatment processes to improve treatment performance.</p></article>
+<article class="service"><svg class="symbol" aria-hidden="true"><use href="#flask"/></svg><h3>Sampling &amp; Testing</h3><p>Sample collection, field measurements, coordination with qualified laboratories and review of analytical results.</p></article>
+<article class="service"><svg class="symbol" aria-hidden="true"><use href="#clock"/></svg><h3>Operator Coverage</h3><p>Scheduled operational assistance during employee absences, vacations, staffing shortages and transitional periods, subject to availability.</p></article>
+<article class="service"><svg class="symbol" aria-hidden="true"><use href="#search"/></svg><h3>Facility Assessments</h3><p>Evaluation of operational practices, equipment condition, maintenance procedures, documentation and opportunities to improve efficiency.</p></article>
+</div><p class="note center">Services are subject to facility requirements, applicable regulatory authorizations and agreed scope of work.</p>
+</div></section>
+<section><div class="wrap center">
+<p class="kicker">Industries &amp; Facilities</p><h2>Who We Serve</h2>
+<p class="lead">Independent support for small and medium-sized treatment facilities, private system owners and organizations with wastewater management needs.</p>
+<div class="sectors">
+<div class="sector"><svg class="symbol" aria-hidden="true"><use href="#building"/></svg>Municipalities</div>
+<div class="sector"><svg class="symbol" aria-hidden="true"><use href="#factory"/></svg>Industrial Facilities</div>
+<div class="sector"><svg class="symbol" aria-hidden="true"><use href="#house"/></svg>Manufactured Housing Communities</div>
+<div class="sector"><svg class="symbol" aria-hidden="true"><use href="#school"/></svg>Schools &amp; Institutions</div>
+<div class="sector"><svg class="symbol" aria-hidden="true"><use href="#tent"/></svg>Campgrounds &amp; Recreation</div>
+<div class="sector"><svg class="symbol" aria-hidden="true"><use href="#drop"/></svg>Private Utilities &amp; Package Plants</div>
+</div></div></section>
+<section id="about" class="cream"><div class="wrap about-grid">
+<div><p class="kicker">About the Company</p><h2>Independent. Qualified. Accountable.</h2>
+<p>Barnaby Redapple Environmental Services LLC is an independently owned environmental services company based in Cincinnati, Ohio, established to provide facility owners with a practical alternative to in-house staffing and larger service providers.</p>
+<p>The company's operational background includes municipal wastewater treatment, industrial wastewater, stormwater treatment, biological processes, solids handling and process monitoring.</p>
+<p>Every facility is different. Service agreements can be structured around routine operational oversight, scheduled site visits, individual projects or short-term technical assistance.</p>
+</div>
+<aside class="qualifications"><h3>Professional Qualifications</h3><p><strong>Ohio Class III</strong><br>Wastewater Operator Certification</p><p><strong>Indiana Class II</strong><br>Wastewater Operator Certification</p><h3>Service Area</h3><p>Based in Cincinnati, Ohio. Inquiries welcome from facilities in Ohio and Indiana.</p><p class="note">Service availability is subject to applicable state requirements, travel distance and scheduling.</p></aside>
+</div></section>
+<section id="contact" class="contact"><div class="wrap">
+<p class="kicker">Get in Touch</p><h2>Let's Discuss Your Facility.</h2>
+<p>Need operational support, assistance with a wastewater treatment issue or an independent assessment of your facility? Contact Barnaby Redapple Environmental Services to discuss your needs.</p>
+<div class="contact-links"><a href="tel:+15133946562">(513) 394-6562</a><a href="mailto:barnabyredapple@gmail.com">barnabyredapple@gmail.com</a></div>
+<p style="margin-top:22px">Cincinnati, Ohio</p>
+</div></section>
 </main>
-
-<footer>
-    &copy; 2026 Barnaby Redapple Environmental Services LLC.
-    All rights reserved.
-</footer>
-
+<footer>&copy; 2026 Barnaby Redapple Environmental Services LLC. All rights reserved.</footer>
 </body>
 </html>
