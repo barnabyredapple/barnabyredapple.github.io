@@ -47,6 +47,16 @@ section{padding:64px 0}
 .qualifications{background:white;border-left:4px solid var(--red);padding:24px}
 .qualifications h3{margin-bottom:12px}
 .qualifications p:last-child{margin-bottom:0}
+.experience{margin-top:46px;padding-top:36px;border-top:1px solid var(--line)}
+.experience .lead{margin-bottom:0;font-size:16px}
+.experience-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:28px;background:white;border:1px solid var(--line);border-radius:4px;overflow:hidden}
+.experience-item{padding:26px 20px;text-align:center}
+.experience-item+.experience-item{border-left:1px solid var(--line)}
+.experience-item h3{font-size:36px;letter-spacing:1px;margin-bottom:12px}
+.experience-item .organization{font-size:15px;font-weight:bold;line-height:1.45;margin-bottom:10px}
+.experience-item .specialty{font-size:14px;line-height:1.55;color:#565c55;margin:0}
+.experience-disclaimer{max-width:800px;margin:18px auto 0;text-align:center;font-size:12px;line-height:1.6;color:#555d55}
+@media(max-width:600px){.experience{margin-top:32px;padding-top:28px}.experience-grid{grid-template-columns:1fr}.experience-item+.experience-item{border-left:0;border-top:1px solid var(--line)}.experience-item{padding:21px 16px}.experience-item h3{font-size:30px}}
 .note{font-size:13px;color:#555d55;margin-top:22px}
 .contact{background:var(--red);color:white;text-align:center}
 .contact .kicker,.contact a{color:white}
@@ -114,13 +124,23 @@ a:focus-visible{outline:2px solid currentColor;outline-offset:4px}
 <div class="sector"><svg class="symbol" aria-hidden="true"><use href="#tent"/></svg>Campgrounds &amp; Recreation</div>
 <div class="sector"><svg class="symbol" aria-hidden="true"><use href="#drop"/></svg>Private Utilities &amp; Package Plants</div>
 </div></div></section>
-<section id="about" class="cream"><div class="wrap about-grid">
+<section id="about" class="cream"><div class="wrap"><div class="about-grid">
 <div><p class="kicker">About the Company</p><h2>Independent. Qualified. Accountable.</h2>
 <p>Barnaby Redapple Environmental Services LLC is an independently owned environmental services company based in Cincinnati, Ohio, established to provide facility owners with a practical alternative to in-house staffing and larger service providers.</p>
-<p>The company's operational background includes municipal wastewater treatment, industrial wastewater, stormwater treatment, biological processes, solids handling and process monitoring.</p>
+<p>Our founder is a state-certified wastewater operator whose professional background includes municipal wastewater treatment, industrial stormwater treatment, biological process control, solids handling, dewatering, equipment monitoring and regulatory compliance. Barnaby Redapple brings this experience to smaller facilities through independent, practical and cost-conscious operational support.</p>
 <p>Every facility is different. Service agreements can be structured around routine operational oversight, scheduled site visits, individual projects or short-term technical assistance.</p>
 </div>
 <aside class="qualifications"><h3>Professional Qualifications</h3><p><strong>Ohio Class III</strong><br>Wastewater Operator Certification</p><p><strong>Indiana Class II</strong><br>Wastewater Operator Certification</p><h3>Service Area</h3><p>Based in Cincinnati, Ohio. Inquiries welcome from facilities in Ohio and Indiana.</p><p class="note">Service availability is subject to applicable state requirements, travel distance and scheduling.</p></aside>
+</div>
+<div class="experience" aria-labelledby="experience-heading">
+<div class="center"><p class="kicker">Founder’s Background</p><h2 id="experience-heading">Professional Experience</h2><p class="lead">Our founder brings hands-on operational experience from major wastewater and stormwater treatment facilities throughout the Greater Cincinnati region.</p></div>
+<div class="experience-grid">
+<article class="experience-item"><h3>MSD</h3><p class="organization">Metropolitan Sewer District of Greater Cincinnati</p><p class="specialty">Municipal Wastewater Treatment</p></article>
+<article class="experience-item"><h3>SD1</h3><p class="organization">Sanitation District No. 1 of Northern Kentucky</p><p class="specialty">Municipal Wastewater Treatment</p></article>
+<article class="experience-item"><h3>CVG</h3><p class="organization">Cincinnati/Northern Kentucky International Airport</p><p class="specialty">Airport Stormwater Treatment</p></article>
+</div>
+<p class="experience-disclaimer">Organizations listed represent the founder’s prior professional experience, not clients or affiliates of Barnaby Redapple Environmental Services LLC. No endorsement is implied.</p>
+</div>
 </div></section>
 <section id="contact" class="contact"><div class="wrap">
 <p class="kicker">Get in Touch</p><h2>Let's Discuss Your Facility.</h2>
